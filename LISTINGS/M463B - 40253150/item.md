@@ -18,5 +18,5 @@ I have no way to test it so I'm selling it as is.
 I have full Schematics for it.
 I can send them to the buyer.
 
-![M463B - Submaster Module - 40253150 - 01.jpg](<M463B - Submaster Module - 40253150 - 01.jpg>)
-![M463B - Submaster Module - 40253150 - 02.jpg](<M463B - Submaster Module - 40253150 - 02.jpg>)
+![M463B - Submaster Module - 40253150 - 01.jpg](<40253150 - 01.jpg>)
+![M463B - Submaster Module - 40253150 - 02.jpg](<40253150 - 02.jpg>)
